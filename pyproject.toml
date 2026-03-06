@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mllm-doc-weaver"
+version = "0.1.0"
+description = "Lightweight multimodal document context builder for RAG experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "JoyPaint"}]
+dependencies = []
+
+[project.scripts]
+doc-weaver = "mllm_doc_weaver.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
