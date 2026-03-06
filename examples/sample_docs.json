@@ -1,0 +1,23 @@
+[
+  {
+    "chunk_id": "txt-001",
+    "modality": "text",
+    "source": "paper_intro.md",
+    "text": "Multimodal retrieval augmented generation combines vision encoders with text retrievers for grounded QA.",
+    "metadata": {"section": "intro"}
+  },
+  {
+    "chunk_id": "img-002",
+    "modality": "image",
+    "source": "fig2.png",
+    "text": "The chart shows latency reductions from dynamic token pruning in a VLM pipeline.",
+    "metadata": {"page": "4"}
+  },
+  {
+    "chunk_id": "tbl-003",
+    "modality": "table",
+    "source": "ablation.csv",
+    "text": "Ablation results: adding image summaries improves exact match from 63.2 to 69.8.",
+    "metadata": {"dataset": "DocVQA"}
+  }
+]
